@@ -1,0 +1,6 @@
+@import 'tailwindcss';
+
+:root { --background: #f7f8f6; --foreground: #142d2a; --accent: #176b5b; --muted: #64736e; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { background: var(--background); color: var(--foreground); font-family: Arial, Tahoma, sans-serif; }
