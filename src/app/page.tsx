@@ -11,7 +11,7 @@ const categories = [
  {title:'زندگی روزمره',description:'ابزارهای ساده برای هر روز',icon:'✳',tools:['محاسبه BMI','محاسبه مصرف سوخت','محاسبه زمان','محاسبه کالری']},
 ];
 const popular=['محاسبه درصد','محاسبه اقساط وام','محاسبه سن','محاسبه تخفیف','تبدیل تاریخ','محاسبه BMI'];
-const links: Record<string,string> = {'محاسبه درصد':'/calculators/percentage'};
+const links: Record<string,string> = {'محاسبه درصد':'/calculators/percentage','محاسبه تخفیف':'/calculators/discount'};
 export default function Home(){
  const [query,setQuery]=useState('');
  const filtered=useMemo(()=>categories.map(c=>({...c,tools:c.tools.filter(t=>t.includes(query.trim()))})).filter(c=>!query.trim()||c.title.includes(query.trim())||c.tools.length>0),[query]);
